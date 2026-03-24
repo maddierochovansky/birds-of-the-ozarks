@@ -22,7 +22,7 @@ The client name has been replaced with a placeholder. Location context (Shell Kn
 ## Project Structure
 
 ```
-birds-showcase/
+birds-of-the-ozarks/
 ├── index.html          # Page structure and SVG illustrations
 ├── README.md
 └── assets/
